@@ -23,7 +23,7 @@ puts everything in one huge INBOX initially. Use filters in ThuBi to separate th
 Gives you some more features, e.g. sort BM by size, which you cannot do in pyBM. No full threaded view, though.
 ***
 
-https://github.com/GONQ/noisebot  * a noise bot not cluttering regular channels, burns cycles
+https://github.com/GONQ/noisebot  * Attackers can't tell the difference between real and fake messages. Noise strengthens anonymity on the network. noise bot is not cluttering regular channels like spam.
 
 https://github.com/yamamushi/bmfec
 
