@@ -1,0 +1,3 @@
+**Japanese** translation of some of the Bitmessage documents
+such as whitepaper or protocol specification.
+* https://kashiko.gitlab.io/bmdocs/
