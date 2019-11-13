@@ -23,7 +23,7 @@ puts everything in one huge INBOX initially. Use filters in ThuBi to separate th
 Gives you some more features, e.g. sort BM by size, which you cannot do in pyBM. No full threaded view, though.
 ***
 
-https://github.com/GONQ/noisebot  * Attackers can't tell the difference between real and fake messages. Noise strengthens anonymity on the network. noise bot is not cluttering regular channels like spam.
+https://github.com/GONQ/noisebot  Attackers can't tell the difference between real and fake messages. Noise strengthens anonymity on the network. noise bot is not cluttering regular channels like spam.
 
 https://github.com/yamamushi/bmfec
 
@@ -44,6 +44,5 @@ spam filter and BM [API](https://github.com/torifier/PyBitmessage/tree/master/bi
 
 a [chan generator](http://bitmessage.mybb.im/viewtopic.php?id=30%23p106) in python, [archived here](http://web.archive.org/web/20180723031649/http://bitmessage.mybb.im/viewtopic.php?id=30%23p222) .
 
-bash menu to use a one-time-pad additional encryption with BM: pyBM-sigoa
+bash menu to use a one-time-pad additional encryption with BM: pyBM-sigoa  https://github.com/sigoa/pybm
 
-https://github.com/GONQ/noisebot sends random garbage BM 
