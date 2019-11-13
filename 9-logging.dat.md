@@ -8,7 +8,8 @@ see also:
 
 
 
-example:
+example content of a **logging.dat** file under /src/:
+
 `
 
 [loggers]
