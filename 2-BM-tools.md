@@ -23,6 +23,8 @@ puts everything in one huge INBOX initially. Use filters in ThuBi to separate th
 Gives you some more features, e.g. sort BM by size, which you cannot do in pyBM. No full threaded view, though.
 ***
 https://github.com/PeterSurda/bitmessage-email-gateway  bidirectional e–mail gateway 
+combine with: bash script to deploy BM on a debian server as [daemon](https://github.com/r51n/auto-bitmessage) 
+
 ***
 
 https://github.com/GONQ/noisebot  Attackers can't tell the difference between real and fake messages. Noise strengthens anonymity on the network. noise bot is not cluttering regular channels like spam.
@@ -35,10 +37,7 @@ https://github.com/bitchan/bitmessage
 
 https://github.com/Thomas-Astade/bitmessaged
 
-https://github.com/Dissem/Abit
-Bitmessage Client for Android
-
-bash script to deploy BM on a debian server as [daemon](https://github.com/r51n/auto-bitmessage) 
+https://github.com/Dissem/Abit        Bitmessage Client for Android
 
 spam filter and BM [API](https://github.com/torifier/PyBitmessage/tree/master/bitmessage-API/spamfilter)
 
