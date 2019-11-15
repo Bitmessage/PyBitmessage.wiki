@@ -10,7 +10,8 @@ Feel free to visit a [couple](http://mx.forum.cool/viewforum.php?id=6) of **[for
 
 
 IRC chat channels [#bitmessage](http://irc.netsplit.de/channels/?chat=bitmessage)  
-use IRC server inside Torbrowser over [TorNet](https://irc.dyne.org/?channels=bitmessage) at irc.dyne.org or at _eris.us.ircnet.net_  , port 6667
+use IRC server inside Torbrowser over [TorNet](https://irc.dyne.org/?channels=bitmessage) at irc.dyne.org or at _eris.us.ircnet.net_  , port 6667 , alternatively: https://kiwiirc.com/nextclient/irc.dyne.org/bitmessage
+
 
 ***
 
