@@ -22,6 +22,8 @@ puts everything in one huge INBOX initially. Use filters in ThuBi to separate th
 
 Gives you some more features, e.g. sort BM by size, which you cannot do in pyBM. No full threaded view, though.
 ***
+https://github.com/PeterSurda/bitmessage-email-gateway  bidirectional e–mail gateway 
+***
 
 https://github.com/GONQ/noisebot  Attackers can't tell the difference between real and fake messages. Noise strengthens anonymity on the network. noise bot is not cluttering regular channels like spam.
 
