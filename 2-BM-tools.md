@@ -23,7 +23,8 @@ puts everything in one huge INBOX initially. Use filters in ThuBi to separate th
 Gives you some more features, e.g. sort BM by size, which you cannot do in pyBM. No full threaded view, though.
 ***
 https://github.com/PeterSurda/bitmessage-email-gateway  bidirectional e–mail gateway 
-combine with: bash script to deploy BM on a debian server as [daemon](https://github.com/r51n/auto-bitmessage) 
+
+* combine with: bash script to deploy BM on a debian server as [daemon](https://github.com/r51n/auto-bitmessage) 
 
 ***
 
