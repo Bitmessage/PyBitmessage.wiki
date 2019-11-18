@@ -10,8 +10,7 @@ see also:
 
 example content of a **logging.dat** file under /src/:
 
-`
-
+```
 [loggers]
 keys = root,null
 
@@ -43,5 +42,4 @@ args=()
 [formatter_syslog]
 format=%(asctime)s %(threadName)s %(filename)s@%(lineno)d %(message)s
 datefmt=%b %d %H:%M:%S
-
-`
+```
