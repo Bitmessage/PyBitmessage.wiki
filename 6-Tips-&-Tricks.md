@@ -12,29 +12,22 @@ edit a text file "logger.dat" [accordingly](https://docs.python.org/2/library/lo
 
 
 [logger_root]
-
 level=NOTSET
-
 handlers=handler_null
 
 [formatters]
-
 keys =
 
 [formatter_null]
-
 wtf=null
 
 [handlers]
-
 keys =
 
 [handler_null]
-
 class =
 
 [loggers]
-
 keys = root
 
 ***
