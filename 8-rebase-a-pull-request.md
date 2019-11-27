@@ -1,4 +1,4 @@
-Maintainers will usually ask contributors to please "rebase their pull request".
+Maintainers will usually ask contributors to please "squash and rebase / reset their pull request".
 
 What they mean by that is to perform the following workflow for the given reasons:
 
