@@ -1,8 +1,8 @@
-here are a few fork branches you might consider merging using the github web interface:
+_here are a few fork branches you might consider merging using the github web interface:_
 
-then download as .zip  and run  bitmessagmain.py
+_then download as .zip  and run  bitmessagmain.py_
 
-these are pull-requests that might get/got rejected or linger around for a long time, so you gotta get active yourself.
+_these are pull-requests that might get/got rejected or linger around for a long time, so you gotta get active yourself._
 
-**cherry2 **: has send-picture button added and does html view immediately (no extra click) link: https://github.com/dimyme/PyBitmessage/tree/cherry2
+* send-picture button added and does html view immediately (no extra click) link: https://github.com/dimyme/PyBitmessage/tree/cherry2
 
