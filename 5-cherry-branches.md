@@ -4,5 +4,5 @@ _these are pull-requests that might get/got rejected or linger around for a long
 _then download as .zip  and run_       python2   bitmessagmain.py
 
 
-* send-picture button added and does html view immediately (no extra click)  (cherry2)[https://github.com/dimyme/PyBitmessage/tree/cherry2]
+* send-picture button added and does html view immediately (no extra click)  [cherry2](https://github.com/dimyme/PyBitmessage/tree/cherry2)
 
